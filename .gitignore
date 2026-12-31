@@ -1,0 +1,36 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Generated synthetic data (reproducible from db/seed/generate.py)
+db/seed/*.sql
+!db/seed/validate.sql
+
+# Go
+/bin/
+*.exe
+*.test
+*.out
+coverage.*
+
+# Web (React + Vite)
+node_modules/
+dist/
+
+# Python (seed generator only)
+__pycache__/
+.ruff_cache/
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude
+CLAUDE.md
+
+# Logs
+*.log
